@@ -24,3 +24,5 @@ In space dungeon pro Rohan and I were Working on the UI and graphics of the game
 
 -Clicker war 
 Clicker war was an introduction to using sprite-kit and was by far where i learned the most about Programming with swift. While I didn't actually get it working it was fun to work on and learned a lot about the basics of sprite-kit. But despite learning a lot even josh wasnt able to figure out why the collisions arent working so i'm giving up for now to work on other stuff that I want.
+
+![](https://github.com/EPCompSci/ios-portfolio-Smnvalex/blob/master/JavelinSprite.png)
